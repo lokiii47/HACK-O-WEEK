@@ -1,0 +1,128 @@
+UNIVERSITY OF KNOWLEDGE (UoK)
+================================
+Address: 123 Knowledge Ave, Academic City
+Website: www.uok.edu
+Registrar's Office: registrar@uok.edu | +1 234 567 890
+
+FACULTIES & DEPARTMENTS
+-----------------------
+1. Faculty of Engineering
+   - Department of Computer Science (CS)
+   - Department of Information Technology (IT)
+   - Department of Electrical Engineering (EE)
+   - Department of Mechanical Engineering (ME)
+
+2. Faculty of Science
+   - Department of Physics (PHY)
+   - Department of Mathematics (MATH)
+   - Department of Chemistry (CHEM)
+
+3. Faculty of Arts
+   - Department of English (ENG)
+   - Department of History (HIST)
+
+4. Faculty of Business
+   - Department of Economics (ECON)
+   - Department of Management (MGMT)
+
+COURSE OFFERINGS (with codes)
+------------------------------
+Computer Science (CS):
+- CS101: Introduction to Programming
+- CS201: Data Structures
+- CS301: Algorithms
+- CS401: Operating Systems
+- CS SEM 5: Advanced Databases
+- CS SEM 3: Web Development
+
+Information Technology (IT):
+- IT101: IT Fundamentals
+- IT201: Networking
+- IT301: Cybersecurity
+- IT401: Cloud Computing
+- IT SEM 5: Network Security
+- IT SEM 3: Database Management
+
+Electrical Engineering (EE):
+- EE101: Circuits
+- EE201: Electronics
+- EE301: Power Systems
+- EE401: Control Systems
+- EE SEM 4: Microcontrollers
+- EE SEM 6: Renewable Energy
+
+Mechanical Engineering (ME):
+- ME101: Thermodynamics
+- ME201: Fluid Mechanics
+- ME301: Solid Mechanics
+- ME401: Heat Transfer
+- ME SEM 6: CAD/CAM
+- ME SEM 4: Manufacturing Processes
+
+Physics (PHY):
+- PHY101: Mechanics
+- PHY201: Electromagnetism
+- PHY301: Quantum Physics
+
+Mathematics (MATH):
+- MATH101: Calculus I
+- MATH201: Linear Algebra
+- MATH301: Differential Equations
+
+English (ENG):
+- ENG101: Composition
+- ENG201: Technical Writing
+
+Economics (ECON):
+- ECON101: Microeconomics
+- ECON201: Macroeconomics
+
+EXAM SCHEDULE – SPRING SEMESTER 2026
+-------------------------------------
+CS SEM 5 (Advanced Databases)      : 2026-05-15
+CS SEM 3 (Web Development)         : 2026-05-18
+IT SEM 5 (Network Security)        : 2026-05-20
+IT SEM 3 (Database Management)     : 2026-05-22
+EE SEM 4 (Microcontrollers)        : 2026-05-17
+EE SEM 6 (Renewable Energy)        : 2026-05-19
+ME SEM 6 (CAD/CAM)                 : 2026-05-21
+ME SEM 4 (Manufacturing Processes) : 2026-05-23
+PHY201 (Electromagnetism)           : 2026-05-16
+MATH301 (Differential Equations)    : 2026-05-24
+ENG201 (Technical Writing)          : 2026-05-25
+ECON201 (Macroeconomics)            : 2026-05-26
+
+IMPORTANT ACADEMIC DATES
+------------------------
+Spring semester starts   : 2026-01-15
+Spring break             : 2026-03-10 to 2026-03-17
+Last day of classes      : 2026-05-05
+Exams begin              : 2026-05-10
+Exams end                : 2026-05-30
+Grades due               : 2026-06-05
+
+CONTACTS FOR ACADEMIC ADVISING
+-------------------------------
+General advising: advisor@uok.edu
+CS/IT advising  : cs.advisor@uok.edu
+Engineering     : eng.advisor@uok.edu
+Science         : sci.advisor@uok.edu
+Arts            : arts.advisor@uok.edu
+Business        : biz.advisor@uok.edu
+
+HOLIDAYS (no classes)
+---------------------
+New Year's Day       : 2026-01-01
+Martin Luther King Jr. Day : 2026-01-19
+Presidents' Day      : 2026-02-16
+Memorial Day         : 2026-05-25
+Independence Day (observed) : 2026-07-03
+Labor Day            : 2026-09-07
+Thanksgiving Break   : 2026-11-26 to 2026-11-27
+
+CAMPUS FACILITIES
+-----------------
+Library hours: Mon-Fri 8am-10pm, Sat-Sun 10am-6pm
+Computer labs: 24/7 with student ID
+Student services: student.services@uok.edu
+IT help desk: help@uok.edu
